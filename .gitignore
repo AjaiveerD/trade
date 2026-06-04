@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Market data and generated reports (may be large or licensed - never commit)
+# The dropzone README is kept; the data files themselves are ignored.
+data/*
+!data/README.md
+reports/
